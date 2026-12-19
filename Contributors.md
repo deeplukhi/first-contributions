@@ -4,6 +4,7 @@
 
 - [Vaishnavi Suryawanshi](https://github.com/VaishnaviSW01)
 - [Omkar Nalgirkar]
+- [deep lukhi](https://github.com/deeplukhi)
 - [Yassine El Alami](https://github.com/ElAlamiY)
 - [Kotyara5243](https://github.com/Kotyara5243)
 - [deepak mishra](https://github.com/BEPAWSITIVE)
